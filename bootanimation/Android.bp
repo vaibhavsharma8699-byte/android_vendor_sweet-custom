@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+
+prebuilt_media {
+    name: "bootanimation_onespot_dark",
+    filename: "bootanimation-dark.zip",
+    product_specific: true,
+    src: "bootanimation-dark.zip",
+}
