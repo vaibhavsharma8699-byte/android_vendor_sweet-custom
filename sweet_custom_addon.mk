@@ -4,7 +4,8 @@
 PRODUCT_PACKAGES += \
     OneSpot \
     OneSpotDialer \
-    OneSpotMessages
+    OneSpotMessages \
+    Lawnchair
 
 # Play Integrity & Private Release Signing (vendor/lineage-priv/ triggers release-keys tag)
 SPOOF_FIRST_API_LEVEL_32 := true
