@@ -12,7 +12,6 @@ PRODUCT_PACKAGES += \
 # Play Integrity & Private Release Signing (vendor/lineage-priv/ triggers release-keys tag)
 SPOOF_FIRST_API_LEVEL_32 := true
 PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/keys/releasekey
-PRODUCT_ADB_KEYS := vendor/sweet-custom/adb_keys
 
 # Snapdragon 732G (Adreno 618) Smooth & Lightweight 120Hz Animation Tuning
 # Keeps GPU-heavy real-time window blurs off so 120Hz transitions stay zero-jank
